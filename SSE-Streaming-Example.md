@@ -1,7 +1,7 @@
 To use SSE streaming (only included with paid IEX subscription plans)
+
+Note that both `IEXCloudClient` and `SSEClient` are `IDisposable`, so they should both be wrapped in `using()` statements
 ```c#
-// both `IEXCloudClient` and `SSEClient` are `IDisposable`,
-// so they should both be wrapped in `using()` statements
 using (var iexCloudClient = new IEXCloudClient("publishableToken", "secretToken", 
 	signRequest: false, useSandBox: false))
 using (var sseClient = iexCloudClient.StockPrices.SubscribeStockQuotesUS(symbols: 
@@ -17,8 +17,8 @@ using (var sseClient = iexCloudClient.StockPrices.SubscribeStockQuotesUS(symbols
 	};
 	Task T = sseClient.StartAsync(); // get task w/o awaiting so that it does not block
 	Console.WriteLine("example work"); // do some work
-	Console.ReadLine(); // now block until ready to stop streaming
-	sseClient.Close();
+	Console.ReadLine("hit enter to finish"); // now block until ready to stop streaming
+	sseClient.Close(); // now finished, so stop streaming
 }
 
 ```
