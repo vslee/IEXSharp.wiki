@@ -1,6 +1,6 @@
 To use SSE streaming (only included with paid IEX subscription plans)
 
-Note that both `IEXCloudClient` and `SSEClient` are `IDisposable`, so they should both be wrapped in `using()` statements
+* Note that both `IEXCloudClient` and `SSEClient` are `IDisposable`, so they should both be wrapped in `using()` statements
 ```c#
 using (var iexCloudClient = new IEXCloudClient("publishableToken", "secretToken", 
 	signRequest: false, useSandBox: false))
