@@ -4,7 +4,7 @@ Note that both `IEXCloudClient` and `SSEClient` are `IDisposable`, so they shoul
 ```c#
 using (var iexCloudClient = new IEXCloudClient("publishableToken", "secretToken", 
 	signRequest: false, useSandBox: false))
-using (var sseClient = iexCloudClient.StockPrices.SubscribeStockQuotesUS(symbols: 
+using (var sseClient = iexCloudClient.StockPrices.QuotesStream(symbols: 
 	new string[] { "spy", "aapl" }, UTP: false, interval: StockQuoteSSEInterval.OneSecond))
 {
 	sseClient.Error += (s, e) =>
