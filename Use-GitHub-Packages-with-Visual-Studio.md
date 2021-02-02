@@ -8,7 +8,7 @@ Then, click the green + to add another source. You can name it as you wish, but 
 
 ![](https://user-images.githubusercontent.com/366757/106563645-f2916980-64e0-11eb-8828-092ef8177524.png)
 
-For some reason, GitHub does not allow unauthenticated access to the package repository. (There is a discussion asking them to change this.) In the meantime, I have created a token for anyone to use to access the IEXSharp packages:
+For some reason, GitHub does not allow unauthenticated access to the package repository. (There is a [discussion](https://github.community/t/download-from-github-package-registry-without-authentication/14407) asking them to change this.) In the meantime, I have created a token for anyone to use in order to access the IEXSharp packages:
 
 User name: vslee
 
