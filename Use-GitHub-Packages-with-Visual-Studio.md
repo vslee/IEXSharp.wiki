@@ -17,6 +17,6 @@ Password: f2761da6e654f058ed543b00d015fcfdcdfe32c6
 ![nuget auth login](https://user-images.githubusercontent.com/366757/106564613-4fd9ea80-64e2-11eb-8a40-361e8c066d65.png)
 
 
-After entering these, you will be able to see and install the pre-release packages. Make sure you use VSLee.IEXSharp and not the plain IEXSharp. The plain IEXSharp was accidentally created by an [ancient commit](https://github.com/vslee/IEXSharp/commit/7c7d8da12838ac6d732ae4b6d5e832fac92ea42c), which has since [been reverted](https://github.com/vslee/IEXSharp/commit/17d3d30d1851776b98be6c4cec1b112d00aa4692).
+After entering these, you will be able to see and install the pre-release packages. Make sure you use `VSLee.IEXSharp` and not the plain `IEXSharp`. The plain `IEXSharp` was accidentally created by an [ancient commit](https://github.com/vslee/IEXSharp/commit/7c7d8da12838ac6d732ae4b6d5e832fac92ea42c), which has since [been reverted](https://github.com/vslee/IEXSharp/commit/17d3d30d1851776b98be6c4cec1b112d00aa4692).
 
 ![viewing pre-releases](https://user-images.githubusercontent.com/366757/106564627-54060800-64e2-11eb-97d4-01a80f6db7b0.png)
